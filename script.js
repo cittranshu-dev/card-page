@@ -6,7 +6,7 @@ const profile = {
   photo: "profile-photo.webp",
   instagram: "cittranshu_robotic_world",
   whatsapp: "+91 98541 61400",
-  linkedin: "https://www.linkedin.com/in/cittranshu-sarma-92b90343a",
+  linkedin: "https://www.linkedin.com/search/results/people/?keywords=CITTRANSHU%20SARMA",
   gmail: "cittranshusarma@gmail.com",
 };
 
@@ -72,21 +72,9 @@ if (instagramHandle) {
 }
 
 const whatsapp = clean(profile.whatsapp);
-
 if (whatsapp) {
   const digits = whatsapp.replace(/\D/g, "");
-  const message = "Hi Cittranshu Sarma";
-
-  if (digits) {
-    const whatsappUrl =
-      `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
-
-    addLink("WhatsApp", whatsapp, whatsappUrl, {
-      src: "logo-whatsapp.webp",
-      fallback: "wa"
-    });
-  }
-}
+  if (digits) addLink("WhatsApp", whatsapp, `https://wa.me/${digits}`, { src: "logo-whatsapp.webp", fallback: "wa" });
 }
 
 const linkedin = clean(profile.linkedin);
