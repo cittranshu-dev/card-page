@@ -6,7 +6,7 @@ const profile = {
   photo: "profile-photo.webp",
   instagram: "cittranshu_robotic_world",
   whatsapp: "+91 98541 61400",
-  linkedin: "https://www.linkedin.com/search/results/people/?keywords=CITTRANSHU%20SARMA",
+  linkedin: "https://www.linkedin.com/in/cittranshu-sarma-92b90343a",
   gmail: "cittranshusarma@gmail.com",
 };
 
