@@ -72,9 +72,21 @@ if (instagramHandle) {
 }
 
 const whatsapp = clean(profile.whatsapp);
+
 if (whatsapp) {
   const digits = whatsapp.replace(/\D/g, "");
-  if (digits) addLink("WhatsApp", whatsapp, `https://wa.me/${digits}`, { src: "logo-whatsapp.webp", fallback: "wa" });
+  const message = "Hi Cittranshu Sarma";
+
+  if (digits) {
+    const whatsappUrl =
+      `https://wa.me/${digits}?text=${encodeURIComponent(message)}`;
+
+    addLink("WhatsApp", whatsapp, whatsappUrl, {
+      src: "logo-whatsapp.webp",
+      fallback: "wa"
+    });
+  }
+}
 }
 
 const linkedin = clean(profile.linkedin);
